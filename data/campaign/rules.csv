@@ -102,7 +102,10 @@ relLevelVengefulAdversaryPlanet,RelationshipLevelDesc,"$faction.rel == VENGEFUL
 $faction.id == adversary
 $player.numColonies > 0",FireAll RelLevelMoreDescription,"To the Adversary, you pose an existential threat to the grand and mighty bulwark of their glorious Project. It won't be long before a zealous Adversary commander assembles a kill-fleet to obliterate both your $shipOrFleet and your fledgling empire - as was once attempted by the polity's enemies.",,
 relLevelAdversaryPKRival,RelLevelMoreDescription,"$faction.id == adversary
-$player.turnedInPlanetkiller == true",,Adversary informants have taken notice of you turning in a planetkiller to a rival faction.,,
+$player.turnedInPlanetkiller",,Adversary informants have taken notice of you turning in a planetkiller to a rival faction.,,
+relLevelAdversaryPKRivalCaden,RelLevelMoreDescription,"$faction.id == adversary
+$player.turnedInPlanetkiller
+$global.cadenBlowsUpSindriaDone",,Adversary informants have taken notice of you turning in a planetkiller to a rival faction - and they are pleased with the results.,,
 ,,,,,,
 # Adversary commission,,,,,,
 CMSNTextRejectHostile_adversary,CMSNTextRejectHostile,$faction.id == adversary,,"""Is this some kind of joke? If you are who you say you are, you have an outstanding death warrant waiting to be served, straight from High Command. I really hope you have an escape plan, because our retribution fleets will be coming to crush you into fine dust.""",,

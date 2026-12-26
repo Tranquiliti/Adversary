@@ -21,7 +21,7 @@
 		"target_rank":"spaceCommander",
 		"target_post":"fleetCommander",
 		"target_personality":"steady",
-		"target_level":3,
+		"target_level":15,
 		"target_skills":{
 			"combat_endurance":2,
 			"impact_mitigation":2,
@@ -86,7 +86,7 @@
 		"target_rank":"spaceCommander",
 		"target_post":"activist",
 		"target_personality":"cautious",
-		"target_level":7,
+		"target_level":15,
 		"target_skills":{
 			"combat_endurance":2,
 			"impact_mitigation":2,
@@ -149,7 +149,7 @@
 		"target_rank":"spaceCommander",
 		"target_post":"fleetCommander",
 		"target_personality":"cautious",
-		"target_level":6,
+		"target_level":15,
 		"target_skills":{
 			"combat_endurance":2,
 			"field_modulation":2,
@@ -214,7 +214,7 @@
 		"target_rank":"spaceCommander",
 		"target_post":"fleetCommander",
 		"target_personality":"steady",
-		"target_level":3,
+		"target_level":15,
 		"target_skills":{
 			"tactical_drills":1,
 			"coordinated_maneuvers":1,
@@ -278,7 +278,7 @@
 		"target_rank":"spaceCommander",
 		"target_post":"mercenary",
 		"target_personality":"reckless",
-		"target_level":6,
+		"target_level":15,
 		"target_skills":{
 			"helmsmanship":2,
 			"combat_endurance":2,
@@ -341,7 +341,7 @@
 		"target_rank":"spaceCommander",
 		"target_post":"fleetCommander",
 		"target_personality":"timid",
-		"target_level":1,
+		"target_level":15,
 		"target_skills":{
 			"tactical_drills":1,
 			"coordinated_maneuvers":1,
@@ -405,7 +405,7 @@
 		"target_rank":"spaceCommander",
 		"target_post":"mercenary",
 		"target_personality":"aggressive",
-		"target_level":3,
+		"target_level":15,
 		"target_skills":{
 			"tactical_drills":1,
 			"coordinated_maneuvers":1,
@@ -474,7 +474,7 @@
 		"target_rank":"spaceCommander",
 		"target_post":"agent",
 		"target_personality":"reckless",
-		"target_level":6,
+		"target_level":15,
 		"target_skills":{
 			"helmsmanship":2,
 			"combat_endurance":2,
@@ -546,7 +546,7 @@
 		"target_rank":"spaceCommander",
 		"target_post":"fleetCommander",
 		"target_personality":"reckless",
-		"target_level":3,
+		"target_level":15,
 		"target_skills":{
 			"coordinated_maneuvers":1,
 			"crew_training":1,
@@ -612,7 +612,7 @@
 		"target_rank":"spaceCommander",
 		"target_post":"fleetCommander",
 		"target_personality":"cautious",
-		"target_level":3,
+		"target_level":15,
 		"target_skills":{
 			"tactical_drills":1,
 			"crew_training":1,
@@ -681,7 +681,7 @@
 		"target_rank":"spaceCommander",
 		"target_post":"mercenary",
 		"target_personality":"reckless",
-		"target_level":3,
+		"target_level":15,
 		"target_skills":{
 			"tactical_drills":1,
 			"coordinated_maneuvers":1,
@@ -752,7 +752,7 @@
 		"target_rank":"spaceCommander",
 		"target_post":"fleetCommander",
 		"target_personality":"reckless",
-		"target_level":3,
+		"target_level":15,
 		"target_skills":{
 			"tactical_drills":1,
 			"coordinated_maneuvers":1,
@@ -821,7 +821,7 @@
 		"target_rank":"spaceCommander",
 		"target_post":"fleetCommander",
 		"target_personality":"steady",
-		"target_level":14,
+		"target_level":25,
 		"target_skills":{
 			"helmsmanship":2,
 			"combat_endurance":2,
@@ -909,7 +909,7 @@
 		"target_post":"fleetCommander",
 		"target_personality":"reckless",
 		"target_aiCoreId":"omega_core",
-		"target_level":10,
+		"target_level":20,
 		"target_skills":{
 			"helmsmanship":2,
 			"combat_endurance":2,
@@ -1002,7 +1002,7 @@
 		"target_rank":"spaceCommander",
 		"target_post":"fleetCommander",
 		"target_personality":"steady",
-		"target_level":14,
+		"target_level":29,
 		"target_skills":{
 			"helmsmanship":2,
 			"combat_endurance":2,
@@ -1101,7 +1101,7 @@
 		"target_rank":"spaceCaptain",
 		"target_post":"fleetCommander",
 		"target_personality":"timid",
-		"target_level":14,
+		"target_level":28,
 		"target_skills":{
 			"helmsmanship":2,
 			"combat_endurance":2,
@@ -1187,7 +1187,7 @@
 		"target_rank":"spaceCommander",
 		"target_post":"fleetCommander",
 		"target_personality":"timid",
-		"target_level":1,
+		"target_level":15,
 		"target_skills":{
 			"tactical_drills":1,
 			"coordinated_maneuvers":1,
@@ -1254,7 +1254,7 @@
 		"target_rank":"spaceCommander",
 		"target_post":"fleetCommander",
 		"target_personality":"reckless",
-		"target_level":3,
+		"target_level":15,
 		"target_skills":{
 			"tactical_drills":1,
 			"coordinated_maneuvers":1,
@@ -1581,7 +1581,7 @@
 		"target_rank":"spaceCommander",
 		"target_post":"fleetCommander",
 		"target_personality":"cautious",
-		"target_level":12,
+		"target_level":25,
 		"target_skills":{
 			"helmsmanship":2,
 			"combat_endurance":2,
@@ -1658,7 +1658,7 @@
 		"target_rank":"spaceCommander",
 		"target_post":"fleetCommander",
 		"target_personality":"steady",
-		"target_level":10,
+		"target_level":25,
 		"target_skills":{
 			"helmsmanship":2,
 			"combat_endurance":2,
@@ -1740,7 +1740,7 @@
 		"target_post":"fleetCommander",
 		"target_personality":"reckless",
 		"target_aiCoreId":"alpha_core",
-		"target_level":13,
+		"target_level":25,
 		"target_skills":{
 			"helmsmanship":2,
 			"combat_endurance":2,
@@ -1828,7 +1828,7 @@
 		"target_post":"fleetCommander",
 		"target_personality":"reckless",
 		"target_aiCoreId":"omega_core",
-		"target_level":14,
+		"target_level":25,
 		"target_skills":{
 			"helmsmanship":2,
 			"combat_endurance":2,
@@ -1919,7 +1919,7 @@
 		"target_post":"fleetCommander",
 		"target_personality":"reckless",
 		"target_aiCoreId":"alpha_core",
-		"target_level":14,
+		"target_level":25,
 		"target_skills":{
 			"helmsmanship":2,
 			"combat_endurance":2,
@@ -2011,7 +2011,7 @@
 		"target_rank":"spaceCommander",
 		"target_post":"fleetCommander",
 		"target_personality":"steady",
-		"target_level":14,
+		"target_level":25,
 		"target_skills":{
 			"helmsmanship":2,
 			"combat_endurance":2,
